@@ -6,12 +6,12 @@
     "elevationFt": 8700,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-14T05:41:05.117Z",
+  "updatedAt": "2026-12-15T01:49:02.686Z",
   "currentStation": null,
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-14T05:41:05.117Z",
-    "lastPredictionCapture": "2026-12-14T05:41:05.117Z",
+    "lastAttempt": "2026-12-15T01:49:02.686Z",
+    "lastPredictionCapture": "2026-12-15T01:49:02.686Z",
     "lastObservation": null,
     "modelFeeds": 10,
     "nwsForecast": true,
@@ -4410,7 +4410,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-04T22:00:00.000Z",
@@ -4446,7 +4446,7 @@
       "modelCount": 6,
       "sourceCount": 7,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-05T07:00:00.000Z",
@@ -4470,7 +4470,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-05T07:00:00.000Z",
@@ -4506,7 +4506,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-05T18:00:00.000Z",
@@ -4542,7 +4542,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-06T00:00:00.000Z",
@@ -4566,7 +4566,7 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-06T07:00:00.000Z",
@@ -4602,7 +4602,7 @@
       "modelCount": 4,
       "sourceCount": 5,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-06T17:00:00.000Z",
@@ -4638,7 +4638,7 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-07T00:00:00.000Z",
@@ -5091,6 +5091,42 @@
       "localHour": "2026-12-16T22:00",
       "leadHours": 72,
       "forecastTempF": 14.1,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-15T01:00:00.000Z",
+      "capturedAt": "2026-12-15T01:49:02.686Z",
+      "validAt": "2026-12-16T01:00:00.000Z",
+      "localHour": "2026-12-15T18:00",
+      "leadHours": 24,
+      "forecastTempF": 26.9,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-15T01:00:00.000Z",
+      "capturedAt": "2026-12-15T01:49:02.686Z",
+      "validAt": "2026-12-17T01:00:00.000Z",
+      "localHour": "2026-12-16T18:00",
+      "leadHours": 48,
+      "forecastTempF": 18.1,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-15T01:00:00.000Z",
+      "capturedAt": "2026-12-15T01:49:02.686Z",
+      "validAt": "2026-12-18T01:00:00.000Z",
+      "localHour": "2026-12-17T18:00",
+      "leadHours": 72,
+      "forecastTempF": 25,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
