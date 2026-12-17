@@ -6,12 +6,12 @@
     "elevationFt": 8700,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-16T21:05:21.248Z",
+  "updatedAt": "2026-12-17T01:47:11.602Z",
   "currentStation": null,
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-16T21:05:21.248Z",
-    "lastPredictionCapture": "2026-12-16T21:05:21.248Z",
+    "lastAttempt": "2026-12-17T01:47:11.602Z",
+    "lastPredictionCapture": "2026-12-17T01:47:11.602Z",
     "lastObservation": null,
     "modelFeeds": 10,
     "nwsForecast": true,
@@ -4662,7 +4662,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-07T08:00:00.000Z",
@@ -4722,7 +4722,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-07T22:00:00.000Z",
@@ -4782,7 +4782,7 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-08T23:00:00.000Z",
@@ -5235,6 +5235,42 @@
       "localHour": "2026-12-19T14:00",
       "leadHours": 72,
       "forecastTempF": 44.4,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-17T01:00:00.000Z",
+      "capturedAt": "2026-12-17T01:47:11.602Z",
+      "validAt": "2026-12-18T01:00:00.000Z",
+      "localHour": "2026-12-17T18:00",
+      "leadHours": 24,
+      "forecastTempF": 24.7,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-17T01:00:00.000Z",
+      "capturedAt": "2026-12-17T01:47:11.602Z",
+      "validAt": "2026-12-19T01:00:00.000Z",
+      "localHour": "2026-12-18T18:00",
+      "leadHours": 48,
+      "forecastTempF": 31.2,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-17T01:00:00.000Z",
+      "capturedAt": "2026-12-17T01:47:11.602Z",
+      "validAt": "2026-12-20T01:00:00.000Z",
+      "localHour": "2026-12-19T18:00",
+      "leadHours": 72,
+      "forecastTempF": 32.8,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
