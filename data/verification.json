@@ -6,12 +6,12 @@
     "elevationFt": 8700,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-20T19:20:43.044Z",
+  "updatedAt": "2026-12-21T00:24:21.225Z",
   "currentStation": null,
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-20T19:20:43.044Z",
-    "lastPredictionCapture": "2026-12-20T19:20:43.044Z",
+    "lastAttempt": "2026-12-21T00:24:21.225Z",
+    "lastPredictionCapture": "2026-12-21T00:24:21.225Z",
     "lastObservation": null,
     "modelFeeds": 10,
     "nwsForecast": true,
@@ -4998,7 +4998,7 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-12T22:00:00.000Z",
@@ -5775,6 +5775,42 @@
       "localHour": "2026-12-23T12:00",
       "leadHours": 72,
       "forecastTempF": 10.3,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-21T00:00:00.000Z",
+      "capturedAt": "2026-12-21T00:24:21.225Z",
+      "validAt": "2026-12-22T00:00:00.000Z",
+      "localHour": "2026-12-21T17:00",
+      "leadHours": 24,
+      "forecastTempF": 35,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-21T00:00:00.000Z",
+      "capturedAt": "2026-12-21T00:24:21.225Z",
+      "validAt": "2026-12-23T00:00:00.000Z",
+      "localHour": "2026-12-22T17:00",
+      "leadHours": 48,
+      "forecastTempF": 12.2,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-21T00:00:00.000Z",
+      "capturedAt": "2026-12-21T00:24:21.225Z",
+      "validAt": "2026-12-24T00:00:00.000Z",
+      "localHour": "2026-12-23T17:00",
+      "leadHours": 72,
+      "forecastTempF": 3.2,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
