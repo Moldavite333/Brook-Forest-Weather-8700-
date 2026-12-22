@@ -6,14 +6,14 @@
     "elevationFt": 8700,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-22T10:16:50.775Z",
+  "updatedAt": "2026-12-22T19:21:10.613Z",
   "currentStation": null,
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-22T10:16:50.775Z",
-    "lastPredictionCapture": "2026-12-22T10:16:50.775Z",
+    "lastAttempt": "2026-12-22T19:21:10.613Z",
+    "lastPredictionCapture": "2026-12-22T19:21:10.613Z",
     "lastObservation": null,
-    "modelFeeds": 5,
+    "modelFeeds": 6,
     "nwsForecast": true,
     "notes": [
       "No suitable NWS station within 60 km and ±2000 ft; station verification unavailable."
@@ -5046,7 +5046,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-13T13:00:00.000Z",
@@ -5955,6 +5955,42 @@
       "localHour": "2026-12-25T03:00",
       "leadHours": 72,
       "forecastTempF": 21.4,
+      "modelCount": 3,
+      "sourceCount": 4,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-22T19:00:00.000Z",
+      "capturedAt": "2026-12-22T19:21:10.613Z",
+      "validAt": "2026-12-23T19:00:00.000Z",
+      "localHour": "2026-12-23T12:00",
+      "leadHours": 24,
+      "forecastTempF": 9.2,
+      "modelCount": 4,
+      "sourceCount": 5,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-22T19:00:00.000Z",
+      "capturedAt": "2026-12-22T19:21:10.613Z",
+      "validAt": "2026-12-24T19:00:00.000Z",
+      "localHour": "2026-12-24T12:00",
+      "leadHours": 48,
+      "forecastTempF": 30.3,
+      "modelCount": 3,
+      "sourceCount": 4,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-22T19:00:00.000Z",
+      "capturedAt": "2026-12-22T19:21:10.613Z",
+      "validAt": "2026-12-25T19:00:00.000Z",
+      "localHour": "2026-12-25T12:00",
+      "leadHours": 72,
+      "forecastTempF": 39,
       "modelCount": 3,
       "sourceCount": 4,
       "nwsIncluded": true,
