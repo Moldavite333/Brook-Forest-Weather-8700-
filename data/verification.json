@@ -6,12 +6,12 @@
     "elevationFt": 8700,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-26T17:41:05.244Z",
+  "updatedAt": "2026-12-26T21:51:48.846Z",
   "currentStation": null,
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-26T17:41:05.244Z",
-    "lastPredictionCapture": "2026-12-26T17:41:05.244Z",
+    "lastAttempt": "2026-12-26T21:51:48.846Z",
+    "lastPredictionCapture": "2026-12-26T21:51:48.846Z",
     "lastObservation": null,
     "modelFeeds": 10,
     "nwsForecast": true,
@@ -5238,7 +5238,7 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-17T01:00:00.000Z",
@@ -5466,7 +5466,7 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "expired"
     },
     {
       "issuedAt": "2026-12-18T19:00:00.000Z",
@@ -6423,6 +6423,42 @@
       "localHour": "2026-12-29T10:00",
       "leadHours": 72,
       "forecastTempF": 33.7,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-26T21:00:00.000Z",
+      "capturedAt": "2026-12-26T21:51:48.846Z",
+      "validAt": "2026-12-27T21:00:00.000Z",
+      "localHour": "2026-12-27T14:00",
+      "leadHours": 24,
+      "forecastTempF": 35.6,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-26T21:00:00.000Z",
+      "capturedAt": "2026-12-26T21:51:48.846Z",
+      "validAt": "2026-12-28T21:00:00.000Z",
+      "localHour": "2026-12-28T14:00",
+      "leadHours": 48,
+      "forecastTempF": 38.2,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-26T21:00:00.000Z",
+      "capturedAt": "2026-12-26T21:51:48.846Z",
+      "validAt": "2026-12-29T21:00:00.000Z",
+      "localHour": "2026-12-29T14:00",
+      "leadHours": 72,
+      "forecastTempF": 38.5,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
